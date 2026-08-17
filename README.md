@@ -1,4 +1,4 @@
-# DC-Motors-movement-sequence
+# Task2: DC-Motors-movement-sequence
 
 A simple Arduino project (built on Tinkercad) that drives 4 DC motors using two L293D motor driver chips, running through a timed sequence of movements.
 
